@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Profile</title>
+    <link rel="stylesheet" href="profile.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f6f9;
+        }
+
+        header {
+            background: #4CAF50;
+            color: white;
+            padding: 15px 20px;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav .left {
+            font-size: 1.5em;
+            font-weight: bold;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            margin: 0;
+            padding: 0;
+        }
+
+        nav ul li {
+            margin: 0 10px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+        }
+
+        nav ul li a:hover {
+            text-decoration: underline;
+        }
+
+        .firstSection {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 40px 20px;
+            background-color: #fff;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            margin: 20px;
+            border-radius: 8px;
+        }
+
+        .firstSection .leftSection {
+            font-size: 1.2em;
+            color: #333;
+        }
+
+        .firstSection .leftSection span {
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        .firstSection .rightSection img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            border: 3px solid #2d6cdf;
+        }
+
+        .secondSection {
+            padding: 40px 20px;
+            background-color: #fff;
+            margin: 20px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+        }
+
+        .secondSection h2 {
+            text-align: center;
+            color: #2d6cdf;
+            margin-bottom: 20px;
+        }
+
+        .secondSection ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .secondSection ul li {
+            background-color: #f4f6fa;
+            margin-bottom: 10px;
+            padding: 10px 15px;
+            border-radius: 5px;
+            color: #333;
+        }
+
+        footer {
+            background-color: #2d6cdf;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        footer p {
+            margin: 0;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="left">Profile</div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="course.html">Subjects</a></li>
+                <li><a href="assignments.html">Assignments</a></li>
+                <li><a href="result.html">Result</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="firstSection">
+            <div class="leftSection">
+                <span><strong>Name:</strong></span>
+                <span><strong>Roll No:</strong></span>
+                <span><strong>Course:</strong></span>
+                <span><strong>Branch:</strong></span>
+                <span><strong>Contact Details:</strong></span>
+            </div>
+            <div class="rightSection">
+                <img src="image.avif" class="image" alt="Profile Picture">
+            </div>
+        </section>
+
+    </main>
+
+</body>
+
+</html>

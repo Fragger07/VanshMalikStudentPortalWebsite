@@ -1,0 +1,141 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f9;
+    margin: 0;
+    padding: 0;
+}
+
+.main {
+    max-width: 900px;
+    margin: 40px auto;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    padding: 30px 20px;
+}
+
+.one {
+    font-size: 2em;
+    color: #4CAF50;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.two {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.two a {
+    text-decoration: none;
+    color: #fff;
+    background: #4CAF50;
+    padding: 10px 20px;
+    margin: 0 10px;
+    border-radius: 5px;
+    display: inline-block;
+}
+
+.two button {
+    padding: 10px 20px;
+    margin: 0 10px;
+    border: none;
+    border-radius: 5px;
+    background: #2196F3;
+    color: #fff;
+
+    font-size: 16px;
+}
+
+.two button.login-btn {
+    background: #4CAF50;
+}
+
+.two button.signup-btn {
+    background: #2196F3;
+}
+
+
+
+.details {
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.details>div {
+    flex: 1 1 250px;
+    background: #f9f9f9;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 10px 0;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
+    text-align: center;
+}
+
+
+
+.modal-bg {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.4);
+    z-index: 1000;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background: #fff;
+    padding: 30px 20px;
+    border-radius: 8px;
+    max-width: 320px;
+    width: 90%;
+    position: relative;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.modal-content h2 {
+    margin-top: 0;
+}
+
+.modal-content input {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+}
+
+.modal-content a {
+    width: 100%;
+    padding: 10px;
+    background: #4CAF50;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.modal-content .close {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    cursor: pointer;
+    font-size: 20px;
+}
+
+.modal-content .signup-btn {
+    background: #2196F3;
+}
+
+.modal-content .msg {
+    margin-top: 10px;
+    text-align: center;
+    font-weight: bold;
+}

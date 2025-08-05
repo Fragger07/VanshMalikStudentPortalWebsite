@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Courses - Student Portal</title>
+    <style>
+        body {
+            background: #f4f4f4;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        .course-main {
+            max-width: 900px;
+            margin: 40px auto;
+            background: #fff;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+            padding: 30px 20px;
+        }
+
+        h1 {
+            color: #004080;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .course-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .course-list li {
+            background: #e3f0ff;
+            margin-bottom: 18px;
+            padding: 18px 20px;
+            border-radius: 8px;
+            box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .course-title {
+            font-size: 1.2em;
+            color: #222;
+            font-weight: bold;
+        }
+
+        .course-desc {
+            color: #555;
+            margin-top: 6px;
+            font-size: 0.98em;
+        }
+
+        .course-action {
+            background: #4CAF50;
+            color: #fff;
+            border: none;
+            border-radius: 5px;
+            padding: 8px 18px;
+            cursor: pointer;
+            font-size: 1em;
+
+        }
+
+    </style>
+</head>
+
+<body>
+    <div class="course-main">
+        <h1>My Courses</h1>
+        <ul class="course-list">
+            <li>
+                <div>
+                    <div class="course-title">Web Development</div>
+                    <div class="course-desc">Learn HTML, CSS, JavaScript, and build real websites.</div>
+                </div>
+                <button class="course-action" onclick="alert('Continue Web Development Course')">Continue</button>
+            </li>
+            <li>
+                <div>
+                    <div class="course-title">Data Structures</div>
+                    <div class="course-desc">Understand arrays, linked lists, stacks, queues, and more.</div>
+                </div>
+                <button class="course-action" onclick="alert('Continue Data Structures Course')">Continue</button>
+            </li>
+            
+            <li>
+                <div>
+                    <div class="course-title">Python Programming</div>
+                    <div class="course-desc">Start coding in Python and solve real-world problems.</div>
+                </div>
+                <button class="course-action" onclick="alert('Continue Python Programming Course')">Continue</button>
+            </li>
+        </ul>
+    </div>
+</body>
+
+</html>
